@@ -32,7 +32,7 @@ E.g. Multicomp MCMF series from Farnell
 | SN74HCT08N | [Farnell 9591796](https://uk.farnell.com/texas-instruments/sn74hct08n/quad-2-input-and-74hct08-dip14/dp/9591796)| 1 | U2 | min order 5 | 
 | SN74HCT245N | [Farnell 9591931](https://uk.farnell.com/texas-instruments/sn74hct245n/ic-bus-transceiver-octal-74hct245/dp/9591931) | 1 | U3 | | 
 | SN74HCT573N | [Farnell 9592091](https://uk.farnell.com/texas-instruments/sn74hct573n/ic-octal-d-type-latch-74hct573/dp/9592091)| 1 | U4 | min order 5| 
-| AS6C62256-55PCN | [Farnell 2253656](https://uk.farnell.com/lyontek/ly62256pl-55lli/sram-256k-32kx8-2-7-5-5v-28pdip/dp/2253656)<br/>[RS 053-8148](https://uk.rs-online.com/web/p/sram/0538148)| 1 | U5 | RS is cheaper<br/>Min order 2| 
+| AS6C62256-55PCN | [Farnell 2253656](https://uk.farnell.com/lyontek/ly62256pl-55lli/sram-256k-32kx8-2-7-5-5v-28pdip/dp/2253656)<br/>[RS 053-8148](https://uk.rs-online.com/web/p/sram/0538148)| 1 | U5 | RS is cheaper<br/>but min order 2| 
 
 ## Sockets / Connectors
 
