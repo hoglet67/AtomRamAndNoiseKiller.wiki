@@ -41,4 +41,4 @@ Latest schematics are here:
 | Precidip 64-way turned pin socket strip | [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818) | 1 | J1-6 | cut as required |
 | 1x3 way straight male 0.1" header | [Farnell 1593412](https://uk.farnell.com/multicomp/2211s-03g/header-1-row-vert-3way/dp/1593412)| 2 | LK1-2 | min order 50 |
 | 1x2 way straight male 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411)| 1 | LK3 | min order 50 |
-| 1x5 way straight male 0.1" header | | 2 | LK4 | min order 50 |
+| 1x5 way straight male 0.1" header | [Farnell 1593414](https://uk.farnell.com/multicomp/2211s-05g/header-tht-vertical-2-54mm-5way/dp/1593414) | 2 | LK4 | min order 50 |
