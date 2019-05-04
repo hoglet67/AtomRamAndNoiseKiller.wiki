@@ -41,7 +41,7 @@ E.g. Multicomp MCMF series from Farnell
 | 14 pin IC socket | [Farnell 1103845](https://uk.farnell.com/multicomp/2227mc-14-03-10-f1/socket-ic-dil-0-3-14way/dp/1103845)| 2 |  | Min order 5 |
 | 20 pin IC socket | [Farnell 1103848](https://uk.farnell.com/multicomp/2227mc-20-03-07-f1/socket-ic-dil-0-3-20way/dp/1103848) | 2 | | Min order 5 |
 | 28 pin 0.6" IC socket | [Farnell 1103852](https://uk.farnell.com/multicomp/2227mc-28-06-07-f1/socket-ic-dil-0-6-28way/dp/1103852)| 1 | | |
-| Precidip 20-way turned pin header strip | [Spiratronics](http://spiratronics.com/turned-pin-single-row-header-plug-20-way.html)| 3 | J1-6 | cut as required:<br/>2x 3 pin<br/>2x 9 pin<br>/2x 10 pin | 
+| Precidip 20-way turned pin header strip | [Spiratronics](http://spiratronics.com/turned-pin-single-row-header-plug-20-way.html)| 3 | J1-6 | cut as required:<br/>2x 3 pin<br/>2x 9 pin<br/>2x 10 pin | 
 | Precidip 64-way turned pin socket strip | [Farnell 2839818](https://uk.farnell.com/preci-dip/310-87-164-41-001101/connector-rcpt-64pos-1row-2-54mm/dp/2839818) | 1 | J1-6 | cut as required |
 | 1x3 way straight male 0.1" header | [Farnell 1593412](https://uk.farnell.com/multicomp/2211s-03g/header-1-row-vert-3way/dp/1593412)| 2 | LK1-2 | min order 50 |
 | 1x2 way straight male 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411)| 1 | LK3 | min order 50 |
