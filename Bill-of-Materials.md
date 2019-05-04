@@ -11,6 +11,7 @@ Latest schematics are here:
 All resistors are standard metal film (0.3W or 0.6W) 1%
 
 E.g. Multicomp MCMF series from Farnell
+
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
 | 270R  | [Farnell 2401738](https://uk.farnell.com/multicomp/mcmf006ff2700a50/res-270r-1-600mw-axial-metal-film/dp/2401738) | 2 | R1-2 | min order 10 |
