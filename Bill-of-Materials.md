@@ -21,7 +21,7 @@ E.g. Multicomp MCMF series from Farnell
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 0.1uF multi layer axial ceramic| [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 6 | C1-5  | min order 10 |
+| 0.1uF multi layer axial ceramic| [Farnell 2860037](https://uk.farnell.com/vishay/a104m15x7rf5taa/cap-0-1-f-50v-20-x7r/dp/2860037) | 5 | C1-5  | min order 10 |
 | 10uF >16V radial electrolytic | [Farnell 2917914](https://uk.farnell.com/panasonic/eca2am100i/cap-10uf-100v-alu-elec-radial/dp/2917914) | 1 | C6 | min order 5 |
 | 100pF ceramic | [Farnell 2860076](https://uk.farnell.com/vishay/k101j10c0gf5uh5/cap-100pf-50v-5-c0g-np0/dp/2860076) | 2 | C7-8 | min order 5 | 
 ## Semiconductors
