@@ -14,7 +14,8 @@ E.g. Multicomp MCMF series from Farnell
 
 |  Part Description | Supplier | Quantity | Part Ref | Notes |
 |-------------------|----------|----------|----------|-------|
-| 270R  | [Farnell 2401738](https://uk.farnell.com/multicomp/mcmf006ff2700a50/res-270r-1-600mw-axial-metal-film/dp/2401738) | 2 | R1-2 | min order 10 |
+| 270R  | [Farnell 2401738](https://uk.farnell.com/multicomp/mcmf006ff2700a50/res-270r-1-600mw-axial-metal-film/dp/2401738) | 1 | R1 | min order 10 |
+| 1K0  | [Farnell 2401753](https://uk.farnell.com/multicomp/mcmf006ff1001a50/res-1k-1-600mw-axial-metal-film/dp/2401753) | 1 | R2 | min order 10 |
 | 10K | [Farnell 2401780](https://uk.farnell.com/multicomp/mcmf006ff1002a50/res-10k-1-600mw-axial-metal-film/dp/2401780) | 1 | R3 | min order 10  |
 
 ## Capacitors
