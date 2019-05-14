@@ -6,6 +6,8 @@ This page covers:
 
 ## Assembly
 
+Important: The value of R2 has changed to 1K0. Please double-check you have this.
+
 Start by giving the board a quick clean on both sides with IPA
 
 It's then recommended to assemble in the following order
