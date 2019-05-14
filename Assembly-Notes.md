@@ -1,0 +1,59 @@
+## Introduction
+
+This page covers:
+- Assembling the Atom 8K Ram and Noise Killer Board
+- Initial testing
+
+## Assembly
+
+Start by giving the board a quick clean on both sides with IPA
+
+It's then recommended to assemble in the following order
+- 270R resistors (R1,2)
+- 10K resistor (R3)
+- 0.1uF axial decoupling capacitors (C1-5)
+- 10 pin SIL male-male header (J1) (just fit J1 at this stage; make sure the pins on the component side won't foul the socket for U1)
+- IC sockets (U1-5)
+- 100pF capacitors (C7,8)
+- C6 (10uF radial) (fitted on it's side)
+- 0.1" headers (LK1-4)
+- This point is a good time to clean the solder side of the board with IPA, as it's less accessible when the remaining headers are fitted.
+- 10 pin SIL male-male header (J2)
+- 9 pin SIL male-male headers (J4,5)
+- 3 pin SIL male-male headers (J3,6)
+
+## Initial Testing
+
+Do the following:
+- before inserting any IC, check for shorts between VCC and GND
+- plug board into Atom (it's more stable this way)
+- fit all ICs
+- fit LK1 south (between "new" and nWE)
+- fit LK2 south (between "new" and nOE)
+- fit LK3
+- fit LK4 in one of the settings marked 1 (i.e. between pins 2 and 3)
+- power up the Atom
+- press BREAK
+- if you do not see the Acorn Atom prompt, immediately switch off and re-check all work for errors
+
+Enter the following program
+```
+10 PRINT $12
+20 L=#8200
+30 P=L
+40[
+50 INC #8000
+60 JMP L
+70]
+80 LINK L 
+```
+
+If all is well you should see two things:
+- the top left hand character should be changing (too fast to see)
+- there should be no screen noise
+
+Leave this running for at least 10 minutes to make sure the system is stable
+
+If you repeat the test with LK3 (NKEN) removed you should see large amounts of screen noise.
+
+
