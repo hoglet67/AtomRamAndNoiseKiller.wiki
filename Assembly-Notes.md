@@ -9,7 +9,8 @@ This page covers:
 Start by giving the board a quick clean on both sides with IPA
 
 It's then recommended to assemble in the following order
-- 270R resistors (R1,2)
+- 270R resistor (R1)
+- 1K0 resistor (R2)
 - 10K resistor (R3)
 - 0.1uF axial decoupling capacitors (C1-5)
 - 10 pin SIL male-male header (J1) (just fit J1 at this stage; make sure the pins on the component side won't foul the socket for U1)
