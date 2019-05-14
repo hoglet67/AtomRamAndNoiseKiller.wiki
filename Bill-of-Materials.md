@@ -4,7 +4,7 @@ This is a bill of materials for the Atom Noise Killer (version 3) board.
 
 Latest schematics are here:
 - [(github)](https://github.com/hoglet67/AtomRamAndNoiseKiller/blob/master/kicad/v3/AtomRamAndNoiseKiller.pdf)
-- [(raw.githack.com)](https://rawcdn.githack.com/hoglet67/AtomRamAndNoiseKiller/4ab12090fd280b2a34151060ddcc148001755af7/kicad/v3/AtomRamAndNoiseKiller.pdf)
+- [(raw.githack.com)](https://rawcdn.githack.com/hoglet67/AtomRamAndNoiseKiller/8cf9a59e428b49e54b07730d826fd43220c7321f/kicad/v3/AtomRamAndNoiseKiller.pdf)
 
 ## Resistors
 
