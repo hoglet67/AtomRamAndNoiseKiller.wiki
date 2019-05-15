@@ -2,7 +2,8 @@
 
 This page covers:
 - Assembling the Atom 8K Ram and Noise Killer Board
-- Initial testing
+- Preparing the Atom
+- Installation and Initial testing
 
 ## Assembly
 
@@ -32,7 +33,7 @@ Remove the following ICs (keep them in a safe place should you wish to revert th
 - IC30 (74LS138)
 - IC32-IC43 (2114L)
 
-## Initial Testing
+## Installation and Initial Testing
 
 Do the following:
 - before inserting any ICs, check for shorts between VCC and GND
@@ -65,5 +66,3 @@ If all is well you should see two things:
 Leave this running for at least 10 minutes to make sure the system is stable
 
 If you repeat the test with LK3 (NKEN) removed you should see large amounts of screen noise.
-
-
