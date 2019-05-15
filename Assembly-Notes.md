@@ -66,3 +66,7 @@ If all is well you should see two things:
 Leave this running for at least 10 minutes to make sure the system is stable
 
 If you repeat the test with LK3 (NKEN) removed you should see large amounts of screen noise.
+
+# Notes
+
+If you are using this board in conjunction with the Atom Video to HDMI Adapter, then for best results use a cable with pin 4 disconnected at the Atom end. This dramatically reduced crosstalk. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=237145#p237145) for more information.
