@@ -25,11 +25,18 @@ It's then recommended to assemble in the following order
 - 9 pin SIL male-male headers (J4,5)
 - 3 pin SIL male-male headers (J3,6)
 
+## Preparing the Atom
+
+Remove the following ICs (keep them in a safe place should you wish to revert this upgrade):
+- IC29 (8304)
+- IC30 (74LS138)
+- IC32-IC43 (2114L)
+
 ## Initial Testing
 
 Do the following:
-- before inserting any IC, check for shorts between VCC and GND
-- plug board into Atom (it's more stable this way)
+- before inserting any ICs, check for shorts between VCC and GND
+- carefully plug board into Atom (it's more stable this way) (the silk screen indicates where it should fit) 
 - fit all ICs
 - fit LK1 south (between "new" and nWE)
 - fit LK2 south (between "new" and nOE)
