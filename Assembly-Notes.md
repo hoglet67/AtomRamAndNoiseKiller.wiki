@@ -69,4 +69,4 @@ If you repeat the test with LK3 (NKEN) removed you should see large amounts of s
 
 # Notes
 
-If you are using this board in conjunction with the Atom Video to HDMI Adapter, then for best results use a cable with pin 4 disconnected at the Atom end. This dramatically reduced crosstalk. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=237145#p237145) for more information.
+If you are using this board in conjunction with the Atom Video to HDMI Adaptor, then for best results use a cable with pin 4 disconnected at the Atom end. This dramatically reduces crosstalk. See [this Stardot post](https://stardot.org.uk/forums/viewtopic.php?p=237145#p237145) for more information.
