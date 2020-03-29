@@ -33,6 +33,10 @@ Remove the following ICs (keep them in a safe place should you wish to revert th
 - IC30 (74LS138)
 - IC32-IC43 (2114L)
 
+Depending on the length of the header pins on your Noise Killer board, it will probably be necessary to "stack" an additional set of headers between the Atom and the Noise Killer board, to raise it up so that it clears the 6847.
+
+On the Bill of Materials, the "Precidip 64-way turned pin socket strip" is intended to be used for this purpose. Alternatively, you could just insert turned pin IC sockets into ICs 29,30,36 and 37.
+
 ## Installation and Initial Testing
 
 Do the following:
