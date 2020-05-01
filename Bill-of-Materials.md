@@ -47,5 +47,6 @@ E.g. Multicomp MCMF series from Farnell
 | 1x3 way straight male 0.1" header | [Farnell 1593412](https://uk.farnell.com/multicomp/2211s-03g/header-1-row-vert-3way/dp/1593412)| 2 | LK1-2 | min order 50 |
 | 1x2 way straight male 0.1" header | [Farnell 1593411](https://uk.farnell.com/multicomp/2211s-02g/header-1-row-vert-2way/dp/1593411)| 1 | LK3 | min order 50 |
 | 1x5 way straight male 0.1" header | [Farnell 1593414](https://uk.farnell.com/multicomp/2211s-05g/header-tht-vertical-2-54mm-5way/dp/1593414) | 2 | LK4 | min order 50 |
+| 0.1" jumper | [Farnell 3226076](https://uk.farnell.com/multicomp/2211s-05g/header-tht-vertical-2-54mm-5way/dp/3226076) | 4 | LK1-4 | min order 100 |
 
 Note: The Precidip turned-pin socket strip is intended to be used to raise the height of the Noise Killer board, so that it comfortably clears the 6847. Alternatively, you can use additional turned pin IC sockets for this purpose.
